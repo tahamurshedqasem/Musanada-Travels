@@ -1,4 +1,7 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+
+
 
 :root {
   --background: #ffffff;
@@ -22,5 +25,18 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Tajawal', sans-serif;
+
+}
+.swiper-pagination-bullet {
+  background: white !important;
+  opacity: 0.6;
+  width: 12px;
+  height: 12px;
+  transition: transform 0.3s ease;
+}
+.swiper-pagination-bullet-active {
+  background: #facc15 !important; /* yellow */
+  opacity: 1;
+  transform: scale(1.2);
 }

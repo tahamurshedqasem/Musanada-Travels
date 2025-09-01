@@ -1,0 +1,22 @@
+{
+  "destinations": "Tourist Destinations",
+  "cities": "Tourist Cities",
+  "offers": "Tourist Offers",
+  "services": "Our Tourism Services",
+  "about": "About the Company",
+  "brand": "Musanada Travels",
+  "slides": [
+    {
+      "title": "Tourism in Malaysia",
+      "button": "Book Your Trip Now"
+    },
+    {
+      "title": "Tourism in Turkey",
+      "button": "Book Your Trip Now"
+    },
+    {
+      "title": "Tourism in Dubai",
+      "button": "Book Your Trip Now"
+    }
+  ]
+}
